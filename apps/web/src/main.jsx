@@ -16,11 +16,14 @@ import Users from './pages/Users.jsx';
 import AllCVs from './pages/AllCVs.jsx';
 import Login from './pages/Login.jsx';
 import './i18n.js';
+import { Analytics } from '@vercel/analytics/react'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <Navbar />
+      <Analytics />
+
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/auth/callback" element={<AuthCallback />} />
